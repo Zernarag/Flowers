@@ -1,0 +1,10 @@
+:root{--bg:#0a0710;box-sizing:
+    border-box;padding-top:
+    env(safe-area-inset-top,0px);
+    padding-bottom:
+    env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0710}}
+:root[data-theme="dark"]{--bg:#0a0710}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none}
