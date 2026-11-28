@@ -1081,5 +1081,5 @@
   // Dedication (supports ?to=Name in URL)
   const TO_NAME = new URLSearchParams(location.search).get('to') || '';
   const dedEl = document.getElementById('dedication');
-  dedEl.textContent = TO_NAME ? `for ${TO_NAME}` : 'for you';
+  dedEl.textContent = TO_NAME ? `for ${TO_NAME}` : 'for yumi';
 })();
